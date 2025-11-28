@@ -1,18 +1,18 @@
 # PosturePal
- slouch posture detector
+### Slouch posture detector
 
-Go to chrome://flags
-Enable:
-     Experimental Web Platform features
-     Web Bluetooth
-Restart browser
+1. Go to chrome://flags
+2. Enable:
+   - Experimental Web Platform features
+   - Web Bluetooth
+3. Restart browser
 
 ![alt text](pics/sketch.png)
 
-![alt text](pics/withenclosure.png)
+![alt text](pics/wiring.png) 
 
 ![alt text](pics/front.png)
 
 ![alt text](pics/back.png)
 
-![alt text](pics/wiring.png)
+![alt text](pics/withenclosure.png)
